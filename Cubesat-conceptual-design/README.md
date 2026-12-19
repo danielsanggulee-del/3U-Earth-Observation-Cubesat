@@ -1,1 +1,0 @@
-# Cubesat-conceptual-design
