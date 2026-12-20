@@ -35,7 +35,7 @@ The satellite uses a monolithic Aluminum 6061-T6 3U skeleton with `6.0 mm` end-f
 | | **Total** | **11** | — | **2,820 g** | **2.82 kg** |
 
 * **SI Moments of Inertia (at CG):** $I_{xx} = 0.02520$, $I_{yy} = 0.00509$, $I_{zz} = 0.02503\text{ kg}\cdot\text{m}^2$
-* **2D Engineering Drawings (DWG. NO. `CUBESAT-001`, Rev A):** Full orthographic envelope views and ballooned exploded BOM available in [`Master Cubesat Engineering Drawing (with BOM).pdf`](<drawings/Master Cubesat Engineering Drawing (with BOM).pdf>).
+* **2D Engineering Drawings (DWG. NO. `CUBESAT-001`, Rev A):** Full orthographic envelope views and ballooned exploded BOM available in [`Master Cubesat Engineering Drawing (with BOM).pdf`](<Drawings/Master Cubesat Engineering Drawing (with BOM).pdf>).
 
 ---
 
