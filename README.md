@@ -2,8 +2,6 @@
 
 A flight-ready mechanical design, structural verification, and subsystem budgeting package for a **3U CubeSat** (`100 × 100 × 340.5 mm`) designed to house a multispectral Earth observation payload in a 500 km Sun-Synchronous Orbit (SSO).
 
-![Exploded View](assets/exploded_view.png)
-
 ## Key Specifications & Verification Summary
 
 | Parameter | Design Value | Standard / Requirement | Status |
@@ -35,7 +33,7 @@ The satellite uses a monolithic Aluminum 6061-T6 3U skeleton with `6.0 mm` end-f
 | | **Total** | **11** | — | **2,820 g** | **2.82 kg** |
 
 * **SI Moments of Inertia (at CG):** $I_{xx} = 0.02520$, $I_{yy} = 0.00509$, $I_{zz} = 0.02503\text{ kg}\cdot\text{m}^2$
-* **2D Engineering Drawings (DWG. NO. `CUBESAT-001`, Rev A):** Full orthographic envelope views and ballooned exploded BOM available in [`Master Cubesat Engineering Drawing (with BOM).pdf`](<drawings/Master Cubesat Engineering Drawing (with BOM).pdf>).
+* **2D Engineering Drawings (DWG. NO. `CUBESAT-001`, Rev A):** Full orthographic envelope views and ballooned exploded BOM available in [`Master Cubesat Engineering Drawing (with BOM).pdf`](/Cubesat-conceptual-design/assets/Master%20Cubesat%20Engineering%20Drawing%20%28with%20BOM%29.pdf).
 
 ---
 
@@ -47,20 +45,19 @@ Finite Element Analysis was performed in **Ansys Mechanical (Student)** on the 6
 
 | 15G Equivalent (von Mises) Stress | 15G Total Deformation |
 | :---: | :---: |
-| ![Stress](assets/fea_stress.png) | ![Deformation](assets/fea_deformation.png) |
+| ![Stress](/Cubesat-conceptual-design/assets/Cubesat%20frame%20FEA%20screenshots/Equivalent%20stress%20%28auto-scale%29.png) | ![Deformation](/Cubesat-conceptual-design/assets/Cubesat%20frame%20FEA%20screenshots/Total%20deformation%20%28auto-scale%29.png) |
 
 ---
 
 ## Subsystem Budgets (Python)
-The script [`scripts/cubesat_budgets.py`](scripts/cubesat_budgets.py) uses the CAD-verified inertia tensor and solar array geometry to size:
+The script [`scripts/cubesat_budgets.py`](/Cubesat-conceptual-design/scripts/cubesat_budgets.py) uses the CAD-verified inertia tensor and solar array geometry to size:
 1. **ADCS:** Bang-bang pitch slew (`30°` in `30 s` $\rightarrow 0.059\text{ mN}\cdot\text{m}$ torque, $0.88\text{ mN}\cdot\text{m}\cdot\text{s}$ peak momentum) and LEO gravity-gradient disturbance torque.
 2. **Power & Battery:** Orbit-average solar generation vs. subsystem duty cycles and eclipse Depth of Discharge (DoD).
 3. **RF Link Budget:** S-band (`2.2 GHz`, `1 Mbps`) downlink $E_b/N_0$ margin vs. ground station elevation angle.
 
-![Subsystem Budgets](assets/cubesat_budgets_summary.png)
+![Subsystem Budgets](/Cubesat-conceptual-design/assets/Python_Cubesate_Budget.png)
 
 ### Running the Budget Script
 ```bash
 pip install numpy matplotlib
 python scripts/cubesat_budgets.py
-
